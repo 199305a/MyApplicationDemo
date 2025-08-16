@@ -1,0 +1,257 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "TextDisplayFont"
+    },
+    {
+      "name": "home",
+      "value": "Home"
+    },
+    {
+      "name": "settings",
+      "value": "Settings"
+    },
+    {
+      "name": "text_input",
+      "value": "search or input"
+    },
+    {
+      "name": "content1",
+      "value": "10 Gigabit Rongzhi Builds New Navigation, Shanghai Mobile and Huawei Build 5G A ² Demonstration City."
+    },
+    {
+      "name": "content2",
+      "value": "Huawei releases HUAWEI Pura 80 series, making imaging far beyond imagination."
+    },
+    {
+      "name": "content3",
+      "value": "Huawei's high-end all flash memory has won the DCIG annual recommendation for storage data security, ranking first in the recommended rankings."
+    },
+    {
+      "name": "content4",
+      "value": "In the era of data awakening, Huawei redefines data storage."
+    },
+    {
+      "name": "content5",
+      "value": "At the 9th Global ICT Energy Efficiency Summit, Huawei showcased its new generation of digital and intelligent site energy solutions, Single SitePower, to assist in the intelligent."
+    },
+    {
+      "name": "type1",
+      "value": "Evaluation"
+    },
+    {
+      "name": "type2",
+      "value": "News"
+    },
+    {
+      "name": "time",
+      "value": "15 minutes ago"
+    },
+    {
+      "name": "HarmonyOS_Italic",
+      "value": "HarmonyOS Italic"
+    },
+    {
+      "name": "HarmonyOS_Condensed",
+      "value": "HarmonyOS Condensed"
+    },
+    {
+      "name": "system_default",
+      "value": "System default"
+    },
+    {
+      "name": "setting",
+      "value": "Setting"
+    },
+    {
+      "name": "preview_text",
+      "value": "Hello World, Preview font effects."
+    },
+    {
+      "name": "font_style",
+      "value": "Font Style"
+    },
+    {
+      "name": "follow_system",
+      "value": "Follow the system"
+    },
+    {
+      "name": "font_size",
+      "value": "Font size"
+    },
+    {
+      "name": "small",
+      "value": "Small"
+    },
+    {
+      "name": "normal",
+      "value": "Normal"
+    },
+    {
+      "name": "large",
+      "value": "Large"
+    },
+    {
+      "name": "huge",
+      "value": "Huge"
+    },
+    {
+      "name": "light",
+      "value": "Light"
+    },
+    {
+      "name": "bold",
+      "value": "Bold"
+    },
+    {
+      "name": "boldest",
+      "value": "Boldest"
+    },
+    {
+      "name": "adjusting_fontSize",
+      "value": "Adjusting font size"
+    },
+    {
+      "name": "text_a",
+      "value": "A"
+    },
+    {
+      "name": "font_weight",
+      "value": "Font weight"
+    },
+    {
+      "name": "Font_settings",
+      "value": "Font settings"
+    },
+    {
+      "name": "font",
+      "value": "Font"
+    },
+    {
+      "name": "Back_to_top",
+      "value": "Back to top"
+    },
+    {
+      "name": "Sample_title",
+      "value": "Implement a simple chat list"
+    },
+    {
+      "name": "Message_time",
+      "value": "2:30 PM"
+    },
+    {
+      "name": "Where_are_you",
+      "value": "Where are you?"
+    },
+    {
+      "name": "Just_went_out",
+      "value": "I just went out"
+    },
+    {
+      "name": "have_arrived_at_the_coffee_shop",
+      "value": "I have arrived at the coffee shop. The environment here is pretty good. Where have you been now?"
+    },
+    {
+      "name": "go_eat_together",
+      "value": "Let's go eat together, haha."
+    },
+    {
+      "name": "No_problem",
+      "value": "No problem."
+    },
+    {
+      "name": "Nice_day",
+      "value": "What a nice day today."
+    },
+    {
+      "name": "Ok",
+      "value": "ok."
+    },
+    {
+      "name": "Dont_have_time",
+      "value": "I don't have time today, let's schedule another time."
+    },
+    {
+      "name": "Half_past_eight",
+      "value": "half past eight."
+    },
+    {
+      "name": "Come_on",
+      "value": "come on."
+    },
+    {
+      "name": "Not",
+      "value": "not."
+    },
+    {
+      "name": "Completed",
+      "value": "Completed."
+    },
+    {
+      "name": "discover",
+      "value": "发现"
+    },
+    {
+      "name": "message",
+      "value": "消息"
+    },
+    {
+      "name": "profile",
+      "value": "我的"
+    },
+    {
+      "name": "search_content",
+      "value": "搜索内容"
+    },
+    {
+      "name": "search_chat",
+      "value": "搜索聊天"
+    },
+    {
+      "name": "edit_profile",
+      "value": "编辑资料"
+    },
+    {
+      "name": "user_nickname",
+      "value": "用户昵称"
+    },
+    {
+      "name": "user_id",
+      "value": "用户ID: 12345678"
+    },
+    {
+      "name": "follow",
+      "value": "关注"
+    },
+    {
+      "name": "fans",
+      "value": "粉丝"
+    },
+    {
+      "name": "likes",
+      "value": "获赞"
+    },
+
+    {
+      "name": "personal_info",
+      "value": "个人资料"
+    },
+    {
+      "name": "help_feedback",
+      "value": "帮助与反馈"
+    },
+    {
+      "name": "about_us",
+      "value": "关于我们"
+    }
+  ]
+}

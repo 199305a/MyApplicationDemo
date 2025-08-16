@@ -1,0 +1,8 @@
+{
+  "src": [
+    "pages/Index",
+    "view/HomePage",
+    "view/SettingsPage",
+    "pages/Index2"
+  ]
+}
